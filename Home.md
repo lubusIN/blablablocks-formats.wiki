@@ -1,3 +1,5 @@
+<img alt="banner-1280x640px" src="https://github.com/user-attachments/assets/a3cc4594-6530-407f-8557-1e592e4c45a7" />
+
 BlaBlaBlocks Formats is a WordPress plugin that extends the native Rich Text experience in the block editor. Instead of introducing new blocks, it leverages the WordPress Formats API to enable inline formatting directly within any block that supports rich text. This allows creators to enrich their content with advanced styling and interactions, without disrupting their editing flow.
 
 ## Why BlaBlaBlocks Formats?
